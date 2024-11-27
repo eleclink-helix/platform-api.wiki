@@ -1,5 +1,6 @@
 - [[🏠 Home|Home]]
 - [[🎓 General|General]]
+- [[📝 Transmission Rights|Transmission Rights]]
 - [[⚡︎ Nominations|Nominations]]
 - [[💬 Messages|Messages]]
 - [[📚 Public Data|Public Data]]
