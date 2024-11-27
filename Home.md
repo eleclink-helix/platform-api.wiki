@@ -16,6 +16,7 @@
 The team working on **Helix** continuously expands the articles with topics about the semantics of the different features. Please find the Wiki articles you're interested in below or by searching in the right sidebar.
 
 * [[🎓 General|General]] - topics not connected to any particular feature _(MTUs, validations, rate limits)_
+* [[📝 Transmission Rights]] - fetching information about awarded _Transmission Rights_
 * [[⚡︎ Nominations|Nominations]] - fetching, submitting and aggregating _Nominations_
 * [[💬 Messages|Messages]] - fetching general and Participant-specific system _Messages_
 * [[🏞️ Public Data|Public Data]] - fetching publicly available data from Helix
