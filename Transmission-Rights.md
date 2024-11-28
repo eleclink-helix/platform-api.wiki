@@ -15,7 +15,7 @@ An example request by a Participant would look like this:
 
 ```bash
 curl -X 'GET' \
-  'https://<api_base_url>/v1/transmission-rights/overview?deliveryDay=2025-06-01&timescales=LONG_TERM&timescales=DAY_AHEAD&timescaleTypes=INTRA_DAY' \
+  'https://<api_base_url>/v1/transmission-rights/overview?deliveryDay=2025-06-01&timescales=LONG_TERM&timescales=DAY_AHEAD' \
   -H 'accept: application/json' \
   -H 'X-API-Key: <your_api_key>' \
   -H 'X-Participant-Ids: <your_participant_id>'
