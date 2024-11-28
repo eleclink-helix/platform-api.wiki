@@ -19,7 +19,7 @@ curl -X 'GET' \
 
 and result in the `AggregatedNominations` schema to be returned with a `200 OK` response code
 
-> 💡 Please do keep in mind that this will only return your Participant organisation's _Aggregated Nominations_. In case you need to see what is ElecLink's overall _Total Nominated Capacity_, please use the [`getPublicPlatformOverview`](https://eleclink-helix.github.io/platform-api/#/public-overview/getPublicPlatformOverview) endpoint.
+> 💡 Please do keep in mind that this will only return your Participant organisation's _Aggregated Nominations_. In case you need to see what is ElecLink's overall _Total Nominated Capacity_ / flow, please use the [`getPublicPlatformOverview`](https://eleclink-helix.github.io/platform-api/#/public-overview/getPublicPlatformOverview) endpoint.
 
 # Entering Nominations using the JSON API
 
