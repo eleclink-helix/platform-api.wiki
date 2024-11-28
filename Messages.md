@@ -8,10 +8,8 @@ On the UI, the various _Messages_ are available under [the little ✉️  icon i
 
 _General System Messages_ contains system-wide announcements that might be relevant to all Participants. Such messages can be about:
 
-* _Auctions_ being published and moving statuses
 * _Nomination Windows_ opening and closing
-* _Buy-Now Offers_ being published
-* _Nomination Window Overrides_ defined in the system
+* _Nomination Window Extensions_ (or time changes)
 
 The General Messages can be accessed via the [`getSystemMessages`](https://eleclink-helix.github.io/platform-api/#/messages/getSystemMessages) endpoint. When querying this endpoint, please ensure to have all mandatory query parameters correctly selected.
 
@@ -19,6 +17,7 @@ The General Messages can be accessed via the [`getSystemMessages`](https://elecl
 
 The _Participant Inbox_ contains messages related to your organisation specifically, including:
 
+* Transmission Rights receivedby JAO for your organisation 
 * Nominations submitted by someone in your Organisation
 * Curtailment action taken on your _Transmission Rights_ and/or _Nominations_
 
