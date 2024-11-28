@@ -2,7 +2,7 @@ Endpoints in the API Specification under the tags starting with the `public` pre
 
 > 💡  Users that are not registered with ElecLink are able to use the **public** endpoints without an _API Key_ for fetching publicly available data from Helix.
 
-Participants are **free to use** these endpoints at their convenience.
+Both ElecLink's Market Participants & the public are **free to use** these endpoints at their convenience. No registration or API-key is needed.
 
 * [Platform Overview](https://helix.eleclink.co.uk/public/platform-overview) - publishing a general overview of the state of the Interconnector
 
