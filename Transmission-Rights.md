@@ -1,5 +1,9 @@
 # Fetching _Transmission Rights_
 
+> 💡 Please do keep in mind that since ElecLink manages it's allocation on JAO, Helix receives the Long Term, Day Ahead and Intraday Transmission Rights from JAO at various times. Therefore your Transmission Rights will only be visible in the Helix platform, following a successful receipt from JAO. 
+
+>❗ Long Term Transmission Rights are received approximately D-2 12:45, Day Ahead are received approximately D-1 11:00. The three Intraday auction Transmission Rights file receipt _(pending regulatory approval)_ will be confirmed at a later date. They are expected at D-1 19:41, D 04:06 and D 16:06. 
+
 To fetch your _Transmission Rights_ as a Participant user using the [`getTransmissionRightsOverview `](https://eleclink-helix.github.io/platform-api/#/transmission-right/getTransmissionRightsOverview) endpoint, it is required to supply the following parameters to the request:
 
 * specify a "Delivery Day" which fits your query in the `deliveryDay` query parameter
