@@ -64,3 +64,40 @@ In order to prevent DDoS attacks or any third party overloading the system, **He
 | ------------ | ---------- |
 | non-authenticated a.k.a [public](https://github.com/eleclink-helix/platform-api/wiki/Public-Data) API calls | 250 requests / 5 minutes / IP address |
 | authenticated API calls using an [_API Key_](https://github.com/eleclink-helix/platform-api#-getting-started) | 500 requests / 5 minutes / _API Key_ |
+
+# Role / Permission Matrix
+
+You can find the current configuration of [Roles and Permissions](https://github.com/eleclink-helix/platform-api#-roles-and-permissions) that are available for Participants. Any other _Permission_ that can be found throughout the [specification](https://github.com/eleclink-helix/platform-api/blob/main/openapi.yaml) are reserved for _Interconnector Operators_ and cannot be added to any Participant _Role_.
+
+| Permission / Role                 | `PART_ADMIN` | `PART_NOMINATOR` | `PART_VIEW` |
+|-----------------------------------|:-:|:-:|:-:|
+| _TRs & Nominations_               |
+| `VIEW_OWN_TRANSMISSION_RIGHTS`    | ✓ | ✓ | ✓ |
+| `VIEW_OWN_NOMINATIONS`            | ✓ | ✓ | ✓ |
+| `MANAGE_OWN_NOMINATIONS`          | ✓ | ✓ |   |
+| _Aggregated Nominations_          |
+| `VIEW_OWN_AGGREGATED_NOMINATIONS` | ✓ | ✓ | ✓ |
+| _Default Nominations_             |
+| `VIEW_OWN_DEFAULT_NOMINATIONS`    | ✓ | ✓ | ✓ |
+| `MANAGE_OWN_DEFAULT_NOMINATIONS`  | ✓ | ✓ |   |
+| _Nomination Gates_                |
+| `VIEW_NOMINATION_GATES_OVERVIEW`  | ✓ | ✓ | ✓ |
+| _Organisations & Users_           |
+| `VIEW_OWN_ORGANISATIONS`          | ✓ | ✓ | ✓ |
+| `VIEW_OWN_USERS`                  | ✓ | ✓ | ✓ |
+| `MANAGE_OWN_USERS`                | ✓ |   |   |
+| `INVITE_OWN_USERS`                | ✓ |   |   |
+| _Dashboards_                      |
+| `VIEW_PARTICIPANT_DASHBOARD`      | ✓ | ✓ | ✓ |
+| _Messages_                        |
+| `VIEW_GENERAL_SYSTEM_MESSAGES`    | ✓ | ✓ | ✓ |
+| `VIEW_PARTICIPANT_MESSAGES`       | ✓ | ✓ | ✓ |
+| _Manual File Upload_              |
+| `MANAGE_OWN_MANUAL_FILE_UPLOAD`   | ✓ | ✓ |   |
+| _Audit Logs_                      |
+| `VIEW_OWN_AUDIT_LOGS`             | ✓ |   | ✓ |
+| _Webhooks_                        |
+| `VIEW_OWN_WEBHOOKS`               | ✓ |   |   |
+| `MANAGE_OWN_WEBHOOKS`             | ✓ |   |   |
+| _Help / FAQ_                      |
+| `VIEW_HELP_FAQ`                   | ✓ | ✓ | ✓ |
