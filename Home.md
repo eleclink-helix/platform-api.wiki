@@ -21,6 +21,7 @@ The team working on **Helix** continuously expands the articles with topics abou
 * [[💬 Messages|Messages]] - fetching general and Participant-specific system _Messages_
 * [[🏞️ Public Data|Public Data]] - fetching publicly available data from Helix
 * [[🕑 DST Procedure|DST Procedure]] - details about how Helix handles clock changes
+* [[🪝 Webhooks|Webhooks]] - detailed information about handling _Webhooks_
 
 ***
 
